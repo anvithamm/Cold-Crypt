@@ -1,19 +1,84 @@
+Use semantic HTML, add basic accessibility and SEO metadata, and move styling to an external stylesheet. Here’s an improved `index.html`:
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cold-Crypt Games — imaginative games created by a young game developer.">
+  <meta name="theme-color" content="#004080">
+
   <title>Cold-Crypt Games</title>
-  <style>
-    h1 {
-      font-size: 90px; color:#004080;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Cold-Crypt Games</h1>
+  <main>
+    <header>
+      <h1>Cold-Crypt Games</h1>
+    </header>
 
-  <p>Welcome to Cold-Crypt Games!</p>
-  <p>Created by a young game developer with a big imagination</p>
+    <section aria-labelledby="welcome">
+      <h2 id="welcome" class="visually-hidden">Welcome</h2>
+      <p>Welcome to Cold-Crypt Games!</p>
+      <p>Created by a young game developer with a big imagination.</p>
+    </section>
+  </main>
 </body>
 </html>
+```
+
+Add a `styles.css` file:
+
+```css
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #18324a;
+  background: #f5f8fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+main {
+  max-width: 48rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  color: #004080;
+  font-size: clamp(3rem, 12vw, 5.625rem);
+  line-height: 1;
+}
+
+p {
+  margin: 0.5rem 0;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+```
+
+This version improves readability on small screens, avoids an inaccessible absolute pixel title size, and separates presentation from document structure.
