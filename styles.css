@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #18324a;
+  background: #f5f8fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+main {
+  max-width: 48rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  color: #A9D39E;
+  font-size: clamp(3rem, 12vw, 5.625rem);
+  line-height: 1;
+}
+
+p {
+  margin: 0.5rem 0;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
