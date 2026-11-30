@@ -1,9 +1,9 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
-  color: #87cefa;
-  background: #061827;
+  color: #18324a;
+  background: #f5f8fc;
 }
 
 * {
@@ -18,8 +18,8 @@ body {
   text-align: center;
   padding: 2rem;
   background:
-    radial-gradient(ellipse at center, rgba(20, 91, 135, 0.3), transparent 65%),
-    #061827;
+    radial-gradient(ellipse at center, rgba(112, 193, 255, 0.18), transparent 65%),
+    #f5f8fc;
 }
 
 main {
@@ -28,20 +28,20 @@ main {
 
 h1 {
   margin: 0 0 1.5rem;
-  color: #87cefa;
+  color: #70c1ff;
   text-shadow:
-    0 0 6px #87cefa,
+    0 0 6px #70c1ff,
     0 0 14px #70c1ff,
-    0 0 28px #38aaff,
-    0 0 52px rgba(56, 170, 255, 0.75);
+    0 0 28px #b5e3ff,
+    0 0 52px rgba(112, 193, 255, 0.75);
   font-size: clamp(3rem, 12vw, 5.625rem);
   line-height: 1;
 }
 
 p {
   margin: 0.5rem 0;
-  color: #b5e3ff;
-  text-shadow: 0 0 10px rgba(112, 193, 255, 0.65);
+  color: #18324a;
+  text-shadow: 0 0 10px rgba(112, 193, 255, 0.45);
   font-size: clamp(1rem, 3vw, 1.25rem);
 }
 
